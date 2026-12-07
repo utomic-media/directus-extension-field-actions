@@ -10,13 +10,13 @@ importers:
     devDependencies:
       '@directus/extensions-sdk':
         specifier: ^18.0.0
-        version: 18.0.0(@types/node@25.9.3)(@unhead/vue@1.11.20(vue@3.5.38(typescript@6.0.3)))(knex@3.1.0)(pinia@2.3.1(typescript@6.0.3)(vue@3.5.38(typescript@6.0.3)))(sass@1.101.0)(terser@5.48.0)(typescript@6.0.3)
+        version: 18.0.0(@types/node@25.9.3)(@unhead/vue@1.11.20(vue@3.5.38(typescript@6.0.3)))(debug@4.4.3)(knex@3.1.0)(pinia@2.3.1(typescript@6.0.3)(vue@3.5.38(typescript@6.0.3)))(sass@1.101.0)(terser@5.51.4)(typescript@6.0.3)
       '@directus/types':
         specifier: ^16.0.0
         version: 16.0.0(knex@3.1.0)(vue@3.5.38(typescript@6.0.3))
       '@vitejs/plugin-vue':
         specifier: ^6.0.7
-        version: 6.0.7(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0))(vue@3.5.38(typescript@6.0.3))
+        version: 6.0.7(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4))(vue@3.5.38(typescript@6.0.3))
       '@vue/test-utils':
         specifier: ^2.4.11
         version: 2.4.11(@vue/compiler-dom@3.5.38)(@vue/server-renderer@3.5.38(vue@3.5.38(typescript@6.0.3)))(vue@3.5.38(typescript@6.0.3))
@@ -34,7 +34,7 @@ importers:
         version: 6.0.3
       vitest:
         specifier: ^4.1.8
-        version: 4.1.8(@types/node@25.9.3)(jsdom@29.1.1)(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0))
+        version: 4.1.8(@types/node@25.9.3)(jsdom@29.1.1)(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4))
       vue:
         specifier: ^3.5.38
         version: 3.5.38(typescript@6.0.3)
@@ -2666,8 +2666,8 @@ packages:
     resolution: {integrity: sha512-51LAVKUSZSVfI05vjPESNc5vwqqZpbXCsU+/+wxlOrUjk2SnFTt97v9ZgQrD4YmxYW1Px6w2KjaDitCfkvgxMQ==}
     engines: {node: '>=8.0.0'}
 
-  terser@5.48.0:
-    resolution: {integrity: sha512-J/9An6vs9Us6wKRriSFXBWdRZapREHqFzdNUKk0pmu804EMR6dr6winwo7e5JDxN4xahxQsuysyYFwlwj4XN/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -3187,12 +3187,12 @@ snapshots:
 
   '@directus/ai@1.3.2': {}
 
-  '@directus/composables@11.5.0(vue@3.5.24(typescript@6.0.3))':
+  '@directus/composables@11.5.0(debug@4.4.3)(vue@3.5.24(typescript@6.0.3))':
     dependencies:
       '@directus/constants': 14.4.0
       '@directus/utils': 13.5.0(vue@3.5.24(typescript@6.0.3))
       '@vueuse/core': 14.0.0(vue@3.5.24(typescript@6.0.3))
-      axios: 1.16.1
+      axios: 1.16.1(debug@4.4.3)
       lodash-es: 4.18.1
       nanoid: 5.1.6
       vue: 3.5.24(typescript@6.0.3)
@@ -3202,9 +3202,9 @@ snapshots:
 
   '@directus/constants@14.4.0': {}
 
-  '@directus/extensions-sdk@18.0.0(@types/node@25.9.3)(@unhead/vue@1.11.20(vue@3.5.38(typescript@6.0.3)))(knex@3.1.0)(pinia@2.3.1(typescript@6.0.3)(vue@3.5.38(typescript@6.0.3)))(sass@1.101.0)(terser@5.48.0)(typescript@6.0.3)':
+  '@directus/extensions-sdk@18.0.0(@types/node@25.9.3)(@unhead/vue@1.11.20(vue@3.5.38(typescript@6.0.3)))(debug@4.4.3)(knex@3.1.0)(pinia@2.3.1(typescript@6.0.3)(vue@3.5.38(typescript@6.0.3)))(sass@1.101.0)(terser@5.51.4)(typescript@6.0.3)':
     dependencies:
-      '@directus/composables': 11.5.0(vue@3.5.24(typescript@6.0.3))
+      '@directus/composables': 11.5.0(debug@4.4.3)(vue@3.5.24(typescript@6.0.3))
       '@directus/constants': 14.4.0
       '@directus/extensions': 4.0.0(knex@3.1.0)(vue@3.5.24(typescript@6.0.3))
       '@directus/themes': 2.0.0(@unhead/vue@1.11.20(vue@3.5.38(typescript@6.0.3)))(pinia@2.3.1(typescript@6.0.3)(vue@3.5.38(typescript@6.0.3)))(vue@3.5.24(typescript@6.0.3))
@@ -3216,7 +3216,7 @@ snapshots:
       '@rollup/plugin-replace': 6.0.3(rollup@4.59.0)
       '@rollup/plugin-terser': 1.0.0(rollup@4.59.0)
       '@rollup/plugin-virtual': 3.0.2(rollup@4.59.0)
-      '@vitejs/plugin-vue': 6.0.1(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0))(vue@3.5.24(typescript@6.0.3))
+      '@vitejs/plugin-vue': 6.0.1(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4))(vue@3.5.24(typescript@6.0.3))
       chalk: 5.6.2
       commander: 14.0.2
       esbuild: 0.26.0
@@ -3228,7 +3228,7 @@ snapshots:
       rollup-plugin-esbuild: 6.2.1(esbuild@0.26.0)(rollup@4.59.0)
       rollup-plugin-styler: 2.0.0(rollup@4.59.0)(typescript@6.0.3)
       semver: 7.7.3
-      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0)
+      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4)
       vue: 3.5.24(typescript@6.0.3)
     transitivePeerDependencies:
       - '@types/node'
@@ -3836,7 +3836,7 @@ snapshots:
     dependencies:
       serialize-javascript: 7.0.5
       smob: 1.6.2
-      terser: 5.48.0
+      terser: 5.51.4
     optionalDependencies:
       rollup: 4.59.0
 
@@ -4085,16 +4085,16 @@ snapshots:
       unhead: 1.11.20
       vue: 3.5.38(typescript@6.0.3)
 
-  '@vitejs/plugin-vue@6.0.1(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0))(vue@3.5.24(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.0.1(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4))(vue@3.5.24(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-beta.29
-      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0)
+      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4)
       vue: 3.5.24(typescript@6.0.3)
 
-  '@vitejs/plugin-vue@6.0.7(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0))(vue@3.5.38(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.0.7(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4))(vue@3.5.38(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0)
+      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4)
       vue: 3.5.38(typescript@6.0.3)
 
   '@vitest/expect@4.1.8':
@@ -4106,13 +4106,13 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.8(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0))':
+  '@vitest/mocker@4.1.8(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4))':
     dependencies:
       '@vitest/spy': 4.1.8
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0)
+      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4)
 
   '@vitest/pretty-format@4.1.8':
     dependencies:
@@ -4298,9 +4298,9 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.16.1:
+  axios@1.16.1(debug@4.4.3):
     dependencies:
-      follow-redirects: 1.16.0
+      follow-redirects: 1.16.0(debug@4.4.3)
       form-data: 4.0.6
       https-proxy-agent: 5.0.1
       proxy-from-env: 2.1.0
@@ -4669,7 +4669,9 @@ snapshots:
 
   flat@6.0.1: {}
 
-  follow-redirects@1.16.0: {}
+  follow-redirects@1.16.0(debug@4.4.3):
+    optionalDependencies:
+      debug: 4.4.3
 
   foreground-child@3.3.1:
     dependencies:
@@ -5560,7 +5562,7 @@ snapshots:
 
   tarn@3.0.2: {}
 
-  terser@5.48.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.17.0
@@ -5626,7 +5628,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0):
+  vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4):
     dependencies:
       lightningcss: 1.32.0
       picomatch: 4.0.4
@@ -5638,12 +5640,12 @@ snapshots:
       esbuild: 0.26.0
       fsevents: 2.3.3
       sass: 1.101.0
-      terser: 5.48.0
+      terser: 5.51.4
 
-  vitest@4.1.8(@types/node@25.9.3)(jsdom@29.1.1)(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0)):
+  vitest@4.1.8(@types/node@25.9.3)(jsdom@29.1.1)(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4)):
     dependencies:
       '@vitest/expect': 4.1.8
-      '@vitest/mocker': 4.1.8(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0))
+      '@vitest/mocker': 4.1.8(vite@8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4))
       '@vitest/pretty-format': 4.1.8
       '@vitest/runner': 4.1.8
       '@vitest/snapshot': 4.1.8
@@ -5660,7 +5662,7 @@ snapshots:
       tinyexec: 1.2.4
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.0
-      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.48.0)
+      vite: 8.0.8(@types/node@25.9.3)(esbuild@0.26.0)(sass@1.101.0)(terser@5.51.4)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 25.9.3
